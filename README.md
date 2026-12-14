@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/jatinnikhade/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jatinnikhade/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/jatinnikhade/DSA/tree/master/0152-maximum-product-subarray) |
+| [0189-rotate-array](https://github.com/jatinnikhade/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/jatinnikhade/DSA/tree/master/0217-contains-duplicate) |
 | [1929-concatenation-of-array](https://github.com/jatinnikhade/DSA/tree/master/1929-concatenation-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jatinnikhade/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -45,4 +46,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jatinnikhade/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/jatinnikhade/DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/jatinnikhade/DSA/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/jatinnikhade/DSA/tree/master/0189-rotate-array) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/jatinnikhade/DSA/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
